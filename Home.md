@@ -1,5 +1,3 @@
-# Home
-
 Welcome to the Smart Contract Service Wiki
 
 Welcome to the official wiki for the Smart Contract Service project! This is your go-to resource for all information related to our project, including how to get started, contribute, and stay up to date with the latest developments.
