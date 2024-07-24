@@ -2,12 +2,6 @@ Welcome to the Smart Contract Service Wiki
 
 Welcome to the official wiki for the Smart Contract Service project! This is your go-to resource for all information related to our project, including how to get started, contribute, and stay up to date with the latest developments.
 
-## Sections
-- [Getting Started](https://github.com/AlbertoBarrago/smart-contract-service/wiki/Getting-Started)
-- [Project Structure](https://github.com/AlbertoBarrago/smart-contract-service/wiki/Project-Structure)
-- [How to Contribute](https://github.com/AlbertoBarrago/smart-contract-service/wiki/How-to-Contribute)
-- [FAQ](https://github.com/yourusername/AlbertoBarrago/smart-contract-service/wiki/FAQ)
-
 Feel free to explore, and don't hesitate to reach out if you have any questions or suggestions!
 
 # Getting Started
