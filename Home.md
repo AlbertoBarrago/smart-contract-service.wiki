@@ -119,22 +119,6 @@ Have an idea for a new feature? Open an issue on GitHub and let us know what you
 
 Thank you for your contributions! Together, we can make this project better.
 
-# FAQ
-
-## How do I install the project?
-Refer to the [Getting Started](https://github.com/yourusername/yourproject/wiki/Getting-Started) page for detailed instructions on setting up the project.
-
-## What are the prerequisites?
-You need Node.js, MetaMask, and an Infura account. Check out the [Getting Started](https://github.com/yourusername/yourproject/wiki/Getting-Started) page for more details.
-
-## How can I contribute?
-We welcome contributions! Check the [How to Contribute](https://github.com/yourusername/yourproject/wiki/How-to-Contribute) page for guidelines on how to get involved.
-
-## Where can I find the changelog?
-The changelog is maintained on the [Changelog](https://github.com/yourusername/yourproject/wiki/Changelog) page.
-
-If you have any other questions, feel free to open an issue on GitHub.
-
 # Changelog
 
 All notable changes to this project will be documented in this file.
