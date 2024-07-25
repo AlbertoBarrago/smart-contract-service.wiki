@@ -43,8 +43,6 @@ Welcome to the Smart Contract Service! Follow the steps below to set up the proj
    npm run deploy
    ```
 
-You're all set! Check out the [Project Structure](https://github.com/yourusername/yourproject/wiki/Project-Structure) page to understand the codebase better.
-
 # Project Structure
 
 Here's a brief overview of the project structure to help you navigate the codebase.
