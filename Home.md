@@ -70,7 +70,6 @@ yourproject/
 - **package.json**: Manages project dependencies and scripts.
 - **README.md**: Provides an overview and setup instructions for the project.
 
-Refer to the [Getting Started](https://github.com/yourusername/yourproject/wiki/Getting-Started) page to set up the project.
 
 # How to Contribute
 
